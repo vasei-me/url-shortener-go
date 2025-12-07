@@ -1,0 +1,23 @@
+# نسخه بسیار ساده
+@"
+# فایل‌های اجرایی
+*.exe
+url-shortener.exe
+
+# فایل‌های باینری
+*.bin
+
+# لاگ‌ها
+*.log
+
+# فایل‌های IDE
+.vscode/
+.idea/
+
+# فایل‌های محیط
+.env
+
+# فایل‌های سیستم
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
